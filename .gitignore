@@ -1,0 +1,7 @@
+.venv/
+.cursor/
+.env
+*.zip/
+
+
+.bedrock_agentcore.yaml

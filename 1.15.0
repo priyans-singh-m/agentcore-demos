@@ -1,0 +1,7 @@
+Requirement already satisfied: boto3 in C:\Users\Priyans Singh\AppData\Local\Programs\Python\Python314\Lib\site-packages (1.43.6)
+Requirement already satisfied: botocore<1.44.0,>=1.43.6 in C:\Users\Priyans Singh\AppData\Local\Programs\Python\Python314\Lib\site-packages (from boto3) (1.43.6)
+Requirement already satisfied: jmespath<2.0.0,>=0.7.1 in C:\Users\Priyans Singh\AppData\Local\Programs\Python\Python314\Lib\site-packages (from boto3) (1.1.0)
+Requirement already satisfied: s3transfer<0.18.0,>=0.17.0 in C:\Users\Priyans Singh\AppData\Local\Programs\Python\Python314\Lib\site-packages (from boto3) (0.17.0)
+Requirement already satisfied: python-dateutil<3.0.0,>=2.1 in C:\Users\Priyans Singh\AppData\Local\Programs\Python\Python314\Lib\site-packages (from botocore<1.44.0,>=1.43.6->boto3) (2.9.0.post0)
+Requirement already satisfied: urllib3!=2.2.0,<3,>=1.25.4 in C:\Users\Priyans Singh\AppData\Local\Programs\Python\Python314\Lib\site-packages (from botocore<1.44.0,>=1.43.6->boto3) (2.7.0)
+Requirement already satisfied: six>=1.5 in C:\Users\Priyans Singh\AppData\Local\Programs\Python\Python314\Lib\site-packages (from python-dateutil<3.0.0,>=2.1->botocore<1.44.0,>=1.43.6->boto3) (1.17.0)
